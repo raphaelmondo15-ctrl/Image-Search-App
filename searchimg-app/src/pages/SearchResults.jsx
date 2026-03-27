@@ -14,15 +14,15 @@ const SearchResults = () => {
     setLoading(true);
     const results = await searchImages(term, pageNumber);
     if (pageNumber === 1) {
-      setImages(results); // first page replaces
+      setImages(results);
     } else {
-      setImages((prev) => [...prev, ...results]); // append next page
+      setImages((prev) => [...prev, ...results]);
     }
     setLoading(false);
   };
 
   useEffect(() => {
-    setPage(1); // reset page on new search
+    setPage(1);
     fetchImages(1);
   }, [term]);
 

@@ -4,9 +4,9 @@ const SearchBar = ({ onSearch }) => {
   const [term, setTerm] = useState("");
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // Prevent page reload
-    if (!term.trim()) return; // Do nothing if input is empty
-    onSearch(term); // Call the parent handler
+    e.preventDefault();
+    if (!term.trim()) return;
+    onSearch(term);
   };
 
   return (
