@@ -10,11 +10,11 @@ const Home = () => {
   const [images, setImages] = useState([]);
   const [loading, setLoading] = useState(false);
 
-  // Fetch default images when Home loads
+
   useEffect(() => {
     const fetchDefaultImages = async () => {
       setLoading(true);
-      const results = await searchImages("popular"); // default query
+      const results = await searchImages("popular");
       setImages(results);
       setLoading(false);
     };
